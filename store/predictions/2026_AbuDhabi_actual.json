@@ -1,0 +1,156 @@
+[
+  {
+    "driver": "VER",
+    "pos": 1,
+    "gap_s": 0.0,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "PIA",
+    "pos": 2,
+    "gap_s": 1.6720000000000002,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "ANT",
+    "pos": 3,
+    "gap_s": 2.315,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "RUS",
+    "pos": 4,
+    "gap_s": 9.533,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "NOR",
+    "pos": 5,
+    "gap_s": 13.79,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HAM",
+    "pos": 6,
+    "gap_s": 15.802,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "LEC",
+    "pos": 7,
+    "gap_s": 17.05,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HAD",
+    "pos": 8,
+    "gap_s": 23.772,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "GAS",
+    "pos": 9,
+    "gap_s": 74.443,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "BEA",
+    "pos": 10,
+    "gap_s": 83.174,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "COL",
+    "pos": 11,
+    "gap_s": 85.366,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HUL",
+    "pos": 12,
+    "gap_s": 86.31,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "LAW",
+    "pos": 13,
+    "gap_s": 86.852,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "SAI",
+    "pos": 14,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Lapped"
+  },
+  {
+    "driver": "CAM",
+    "pos": 15,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Lapped"
+  },
+  {
+    "driver": "ALO",
+    "pos": 16,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Lapped"
+  },
+  {
+    "driver": "ALB",
+    "pos": 17,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Lapped"
+  },
+  {
+    "driver": "STR",
+    "pos": 18,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Lapped"
+  },
+  {
+    "driver": "PER",
+    "pos": 19,
+    "gap_s": null,
+    "laps_down": 2,
+    "status": "Lapped"
+  },
+  {
+    "driver": "BOR",
+    "pos": 20,
+    "gap_s": null,
+    "laps_down": 22,
+    "status": "Retired"
+  },
+  {
+    "driver": "BOT",
+    "pos": 21,
+    "gap_s": null,
+    "laps_down": 35,
+    "status": "Retired"
+  },
+  {
+    "driver": "LIN",
+    "pos": 22,
+    "gap_s": null,
+    "laps_down": 58,
+    "status": "Retired"
+  }
+]

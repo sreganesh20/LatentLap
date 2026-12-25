@@ -550,5 +550,29 @@
     "prediction_eligible": true,
     "pace_context": "unflagged",
     "prediction_exclusion_reason": ""
+  },
+  "2026_R23_Q": {
+    "circuit_name": "AbuDhabi",
+    "circuit_type": "balanced",
+    "race_round": 23,
+    "year": 2026,
+    "session_type": "Q",
+    "n_fingerprints": 22,
+    "path": "2026_R23_Q.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
+  },
+  "2026_R23_R": {
+    "circuit_name": "AbuDhabi",
+    "circuit_type": "balanced",
+    "race_round": 23,
+    "year": 2026,
+    "session_type": "R",
+    "n_fingerprints": 21,
+    "path": "2026_R23_R.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
   }
 }

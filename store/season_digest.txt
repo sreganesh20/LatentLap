@@ -1,5 +1,5 @@
 LATENTLAP 2026 SEASON DIGEST
-Telemetry-derived analysis through R20; classifications through R23.
+Telemetry-derived analysis through R23; classifications through R23.
 Timing/results are observations. Fingerprint, ERS and pace signals are derived/inferred; forecasts are model outputs.
 
 DRIVER ROSTER (code — name — team):
@@ -63,39 +63,39 @@ CLOSEOUT CLASSIFICATIONS (Jolpica; not telemetry-derived):
 FIA chassis/aero declarations through R23 are recorded; no isolated performance gains or carryover asserted.
 
 GRAND PRIX QUALIFYING PACE (Q only; median % off session-fastest, lower = quicker):
-  Mercedes: 0.197%
-  Ferrari: 0.395%
+  Mercedes: 0.172%
+  Ferrari: 0.408%
   Red Bull: 0.546%
-  McLaren: 0.590%
-  VCARB: 1.620%
-  Audi: 1.782%
-  Alpine: 1.985%
+  McLaren: 0.588%
+  VCARB: 1.527%
+  Audi: 1.794%
+  Alpine: 1.917%
   Haas: 2.532%
-  Williams: 2.837%
-  Aston Martin: 4.157%
-  Cadillac: 4.203%
+  Williams: 2.782%
+  Aston Martin: 3.939%
+  Cadillac: 4.113%
 
 SEASON H2H ACROSS LINEUP CHANGES (Q + SQ; anchor driver vs all teammates faced):
-  Haas: BEA vs CAM, HIR, OCO — H2H 19-6 over 25 sessions / 19 weekends (R1–R20)
-  Red Bull: VER vs HAD, LAW — H2H 20-4 over 24 sessions / 19 weekends (R2–R20)
-  VCARB: LIN vs LAW, TSU — H2H 11-14 over 25 sessions / 20 weekends (R1–R20)
+  Haas: BEA vs CAM, HIR, OCO — H2H 21-7 over 28 sessions / 22 weekends (R1–R23)
+  Red Bull: VER vs HAD, LAW — H2H 21-6 over 27 sessions / 22 weekends (R2–R23)
+  VCARB: LIN vs LAW, TSU — H2H 14-14 over 28 sessions / 23 weekends (R1–R23)
 
 TEAMMATE QUALIFYING HISTORY (every same-team pairing; median gap, head-to-head):
-  Alpine: GAS (Pierre Gasly) ahead of COL (Franco Colapinto) by 0.485s, H2H 19-7 over 26 sessions / 20 weekends
-  Aston Martin: ALO (Fernando Alonso) ahead of STR (Lance Stroll) by 0.421s, H2H 20-3 over 23 sessions / 18 weekends
-  Audi: HUL (Nico Hulkenberg) ahead of BOR (Gabriel Bortoleto) by 0.039s, H2H 14-12 over 26 sessions / 20 weekends
-  Cadillac: PER (Sergio Perez) ahead of BOT (Valtteri Bottas) by 0.090s, H2H 14-11 over 25 sessions / 20 weekends
-  Ferrari: LEC (Charles Leclerc) ahead of HAM (Lewis Hamilton) by 0.004s, H2H 14-12 over 26 sessions / 20 weekends
-  Haas: BEA (Oliver Bearman) ahead of CAM (Rafael Camara) by 2.385s, H2H 1-0 over 1 sessions / 1 weekends
+  Alpine: GAS (Pierre Gasly) ahead of COL (Franco Colapinto) by 0.434s, H2H 22-7 over 29 sessions / 23 weekends
+  Aston Martin: ALO (Fernando Alonso) ahead of STR (Lance Stroll) by 0.384s, H2H 23-3 over 26 sessions / 21 weekends
+  Audi: HUL (Nico Hulkenberg) ahead of BOR (Gabriel Bortoleto) by 0.046s, H2H 16-13 over 29 sessions / 23 weekends
+  Cadillac: PER (Sergio Perez) ahead of BOT (Valtteri Bottas) by 0.087s, H2H 15-13 over 28 sessions / 23 weekends
+  Ferrari: LEC (Charles Leclerc) ahead of HAM (Lewis Hamilton) by 0.007s, H2H 16-13 over 29 sessions / 23 weekends
+  Haas: BEA (Oliver Bearman) ahead of CAM (Rafael Camara) by 0.703s, H2H 3-1 over 4 sessions / 4 weekends
   Haas: BEA (Oliver Bearman) ahead of HIR (Ryo Hirakawa) by 0.875s, H2H 1-0 over 1 sessions / 1 weekends
   Haas: BEA (Oliver Bearman) ahead of OCO (Esteban Ocon) by 0.294s, H2H 17-6 over 23 sessions / 17 weekends
-  McLaren: NOR (Lando Norris) ahead of PIA (Oscar Piastri) by 0.070s, H2H 19-7 over 26 sessions / 20 weekends
-  Mercedes: ANT (Andrea Kimi Antonelli) ahead of RUS (George Russell) by 0.077s, H2H 13-13 over 26 sessions / 20 weekends
-  Red Bull: VER (Max Verstappen) ahead of HAD (Isack Hadjar) by 0.134s, H2H 16-4 over 20 sessions / 16 weekends
+  McLaren: NOR (Lando Norris) ahead of PIA (Oscar Piastri) by 0.070s, H2H 21-8 over 29 sessions / 23 weekends
+  Mercedes: ANT (Andrea Kimi Antonelli) ahead of RUS (George Russell) by 0.087s, H2H 15-14 over 29 sessions / 23 weekends
+  Red Bull: VER (Max Verstappen) ahead of HAD (Isack Hadjar) by 0.131s, H2H 17-6 over 23 sessions / 19 weekends
   Red Bull: VER (Max Verstappen) ahead of LAW (Liam Lawson) by 0.552s, H2H 4-0 over 4 sessions / 3 weekends
-  VCARB: LAW (Liam Lawson) ahead of LIN (Arvid Lindblad) by 0.088s, H2H 14-7 over 21 sessions / 17 weekends
+  VCARB: LAW (Liam Lawson) ahead of LIN (Arvid Lindblad) by 0.036s, H2H 14-10 over 24 sessions / 20 weekends
   VCARB: LIN (Arvid Lindblad) ahead of TSU (Yuki Tsunoda) by 0.742s, H2H 4-0 over 4 sessions / 3 weekends
-  Williams: SAI (Carlos Sainz) ahead of ALB (Alexander Albon) by 0.188s, H2H 17-7 over 24 sessions / 19 weekends
+  Williams: SAI (Carlos Sainz) ahead of ALB (Alexander Albon) by 0.197s, H2H 20-7 over 27 sessions / 22 weekends
 
 POWER UNITS AND ADUO UPGRADE STATE:
   Audi (supplies Audi): ADUO upgrade 1 deployed at round 7
