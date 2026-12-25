@@ -526,5 +526,29 @@
     "prediction_eligible": true,
     "pace_context": "unflagged",
     "prediction_exclusion_reason": ""
+  },
+  "2026_R22_Q": {
+    "circuit_name": "Qatar",
+    "circuit_type": "high_speed",
+    "race_round": 22,
+    "year": 2026,
+    "session_type": "Q",
+    "n_fingerprints": 22,
+    "path": "2026_R22_Q.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
+  },
+  "2026_R22_R": {
+    "circuit_name": "Qatar",
+    "circuit_type": "high_speed",
+    "race_round": 22,
+    "year": 2026,
+    "session_type": "R",
+    "n_fingerprints": 22,
+    "path": "2026_R22_R.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
   }
 }
