@@ -306,10 +306,13 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
     if dossier.get("weekend_summary"):
         out.append(f"WEEKEND STORY: {dossier['weekend_summary']}")
 
-    if meta.get("coverage") == "classification_only":
+    if meta.get("coverage") in ("classification_only", "telemetry_and_classification"):
         from data.closeout import closeout_rounds
         observed = closeout_rounds().get(meta["round"], {}).get("sessions", {})
-        out.append("CLASSIFICATION-ONLY COVERAGE: telemetry, inferred pace, sector, stint and ERS metrics are not yet available.")
+        if meta.get("coverage") == "classification_only":
+            out.append("CLASSIFICATION-ONLY COVERAGE: telemetry, inferred pace, sector, stint and ERS metrics are not yet available.")
+        else:
+            out.append("CLASSIFICATION AND TELEMETRY COVERAGE: observed classifications and derived pace are separate evidence.")
         for session in ("Q", "R"):
             rows = observed.get(session, {}).get("rows", [])
             if rows:
@@ -330,7 +333,7 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
             "result", "classification", "dnf", "retire", "race",
         )
     )
-    if wants_race_results:
+    if wants_race_results and meta.get("coverage") not in ("classification_only", "telemetry_and_classification"):
         race_snap = ((dossier.get("performance_snapshot") or {}).get("sessions") or {}).get("R")
         result_rows = (race_snap or {}).get("results") or []
         if result_rows:
@@ -496,6 +499,12 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
         if technical:
             out.append("REPORTED UPGRADE INTENT:")
             out.extend(f"  - {line}" for line in technical[:12])
+
+    if any(word in q for word in ("grid", "penalty", "penalties", "race", "start")):
+        penalties = _flatten_items(dossier.get("grid_penalty_context"))
+        if penalties:
+            out.append("GRID PENALTY CONTEXT (not pace):")
+            out.extend(f"  - {line}" for line in penalties)
 
     pred = dossier.get("prediction_review") or {}
     if any(word in q for word in ("predict", "forecast", "model", "expected")) and pred:

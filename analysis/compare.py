@@ -206,7 +206,7 @@ def compare_session(circuit_name: str, pred_type: str, year: int = 2026):
     print(f"  {'─'*6}  {'─'*16}  {'─'*4}  {'─'*6}  {'─'*5}  {'─'*9}  {'─'*11}"
           + (f"  {'─'*8}  {'─'*9}" if not is_race else ""))
 
-    pos_all, pos_fin, gap_err, dnfs = [], [], [], []
+    pos_all, pos_fin, gap_err, dnfs, dns = [], [], [], [], []
     in_range_n = compared_n = 0
 
     for drv in all_drivers:
@@ -227,14 +227,17 @@ def compare_session(circuit_name: str, pred_type: str, year: int = 2026):
             or "dnf" in status_text
             or "disqualified" in status_text
         )
-        if is_dnf:
+        is_dns = is_race and bool(ar) and status_text in {"did not start", "dns", "withdrawn"}
+        if is_dns:
+            dns.append(drv)
+        elif is_dnf:
             dnfs.append(drv)
 
         if isinstance(pred_pos, int) and isinstance(act_pos, int):
             d_pos = act_pos - pred_pos
             d_pos_str = f"{d_pos:+d}"
             pos_all.append(abs(d_pos))
-            if not is_dnf:
+            if not is_dnf and not is_dns:
                 pos_fin.append(abs(d_pos))
         else:
             d_pos_str = "—"
@@ -249,7 +252,9 @@ def compare_session(circuit_name: str, pred_type: str, year: int = 2026):
         else:
             pred_gap_str = "—"
 
-        if is_dnf:
+        if is_dns:
+            act_gap_str = "DNS"
+        elif is_dnf:
             act_gap_str = "DNF"
         elif laps_down:
             # A lapped car is not "+36s" behind — it finished a lap down, and
@@ -285,10 +290,12 @@ def compare_session(circuit_name: str, pred_type: str, year: int = 2026):
         print(f"  Mean absolute position error: {np.mean(pos_all):.1f} places "
               f"({len(pos_all)} classified)")
     if pos_fin and len(pos_fin) != len(pos_all):
-        print(f"  Excluding retirements:        {np.mean(pos_fin):.1f} places "
+        print(f"  Finishers only:               {np.mean(pos_fin):.1f} places "
               f"({len(pos_fin)} finishers)")
     if dnfs:
         print(f"  Retirements ({len(dnfs)}): {', '.join(dnfs)}")
+    if dns:
+        print(f"  Non-starters ({len(dns)}): {', '.join(dns)}")
     if not is_race:
         if gap_err:
             print(f"  Mean absolute gap error:      {np.mean(gap_err):.3f}s")

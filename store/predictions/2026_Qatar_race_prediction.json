@@ -14,7 +14,8 @@
     "Primary signal: lap_time_gap_pct",
     "Harvest adjustment: not used for race/sprint-race fingerprints",
     "Weighting: circuit similarity \u00d7 recency \u00d7 regulation epoch \u00d7 persistent upgrades \u00d7 session type \u00d7 fingerprint confidence",
-    "Earlier regulation regimes are down-weighted"
+    "Earlier regulation regimes are down-weighted",
+    "Retrospective closeout forecast reconstructed after the weekend with earlier-round session history; not a contemporaneous pre-race prediction."
   ],
   "predictions": [
     {

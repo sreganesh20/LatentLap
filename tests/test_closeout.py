@@ -29,11 +29,13 @@ class CloseoutTests(unittest.TestCase):
     def test_classifications_not_fingerprints(self):
         for n in closeout_rounds():
             dossier = load_dossier(n)
-            self.assertEqual(dossier["metadata"]["coverage"], "classification_only")
+            self.assertEqual(dossier["metadata"]["coverage"], "telemetry_and_classification")
             text = dossier_to_text(dossier, "race results and upgrades")
             self.assertIn("OBSERVED R CLASSIFICATION", text)
             self.assertIn("AUTHORITATIVE WEEKEND UPGRADE INVENTORY", text)
-            self.assertIn("CLASSIFICATION-ONLY COVERAGE", text)
+            self.assertIn("CLASSIFICATION AND TELEMETRY COVERAGE", text)
+            self.assertEqual(set(dossier["performance_snapshot"]["sessions"]), {"Q", "R"})
+            self.assertEqual(dossier["prediction_review"]["status"], "available")
         index = load_index()
         self.assertTrue(all(m["n_fingerprints"] > 0 for m in index.values()))
 
@@ -45,6 +47,29 @@ class CloseoutTests(unittest.TestCase):
             self.assertEqual(sum(e["declared_parts"] for e in entries), count)
             self.assertTrue(all(not e["affects_prediction"] for e in entries))
             self.assertTrue(all(not e["incoming"] for e in get_upgrade_timeline() if e["round"] == n))
+
+    def test_vegas_dns_not_finisher(self):
+        from analysis.compare import compare_session
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from unittest.mock import patch
+        import json
+        from pathlib import Path
+        actual = json.loads(Path("store/predictions/2026_LasVegas_actual.json").read_text())
+        with patch("analysis.compare.load_actual_results", return_value=actual), patch("analysis.compare._save_actual_results"), redirect_stdout(StringIO()) as output:
+            self.assertTrue(compare_session("LasVegas", "race"))
+        self.assertIn("18 finishers", output.getvalue())
+        self.assertIn("Non-starters (1): ALB", output.getvalue())
+
+    def test_commentary_and_forecast_labels(self):
+        import json
+        from pathlib import Path
+        notes = json.loads(Path("data/commentary.json").read_text())
+        self.assertEqual([x["round"] for x in notes], list(range(1, 24)))
+        for circuit in ("LasVegas", "Qatar", "AbuDhabi"):
+            for session in ("quali", "race"):
+                pred = json.loads(Path(f"store/predictions/2026_{circuit}_{session}_prediction.json").read_text())
+                self.assertTrue(any("Retrospective closeout" in note for note in pred["methodology_notes"]))
 
     def test_real_reference_required(self):
         from unittest.mock import patch

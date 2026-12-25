@@ -98,6 +98,7 @@ TEAMMATE QUALIFYING HISTORY (every same-team pairing; median gap, head-to-head):
   Williams: SAI (Carlos Sainz) ahead of ALB (Alexander Albon) by 0.197s, H2H 20-7 over 27 sessions / 22 weekends
 
 POWER UNITS AND ADUO UPGRADE STATE:
+FIA final 2026 review (10 Nov): no additional ADUO opportunities awarded; fresh PU elements do not establish performance homologation. Source: https://www.fia.com/news/fia-announces-aduo-results-following-third-review-periods-2026
   Audi (supplies Audi): ADUO upgrade 1 deployed at round 7
   Ferrari (supplies Cadillac, Ferrari, Haas): ADUO upgrade 1 deployed at round 8; upgrade 2 deployed at round 13
   Honda (supplies Aston Martin): ADUO upgrade 1 deployed at round 12

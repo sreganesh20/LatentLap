@@ -340,10 +340,9 @@ The default model is configured in `analysis/llm.py`.
 ## 2026 season closeout
 
 The season ended at R23. The committed analytical fingerprints and telemetry extracts
-currently end at R20. The **separate** classification archive
+now cover R01–R23 (58 sessions). The **separate** classification archive
 `store/2026_closeout_results.json` contains all six final-weekend Q/R classifications
-and final driver/constructor standings from Jolpica. The Race Analysis page displays
-classification-only weekends without inventing pace, ERS, sector or stint analytics.
+and final driver/constructor standings from Jolpica. The Race Analysis page uses the committed Q/R telemetry and keeps observed classification separate from inferred pace and ERS analytics. The final three weekends have retrospective, earlier-round-only predictions.
 Jolpica dates use the API's published date convention (Las Vegas can differ from
 the local race date). The archive can be refreshed with:
 
@@ -352,7 +351,7 @@ python scripts/fetch_closeout_results.py
 python run.py build-digest
 ```
 
-### Remaining analytical backfill
+### Reproducing the analytical backfill
 
 Use a FastF1 installation with authorised access to the timing service or an existing
 local FastF1 cache. FastF1 3.10 may request F1 account authentication; configure that

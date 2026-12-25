@@ -423,6 +423,7 @@ def build_season_digest():
         if pu:
             pu_teams[pu].add(car["team"])
     out.append("POWER UNITS AND ADUO UPGRADE STATE:")
+    out.append("FIA final 2026 review (10 Nov): no additional ADUO opportunities awarded; fresh PU elements do not establish performance homologation. Source: https://www.fia.com/news/fia-announces-aduo-results-following-third-review-periods-2026")
     for pu, teams in sorted(pu_teams.items()):
         line = f"  {pu} (supplies {', '.join(sorted(teams))})"
         upg = PU_ADUO_UPGRADES.get(pu)

@@ -301,5 +301,44 @@
       "Haas substitution",
       "weather"
     ]
+  },
+  {
+    "round": 21,
+    "circuit": "LasVegas",
+    "date": "2026-11-22",
+    "headline": "Verstappen wins in Las Vegas; Antonelli fastest in qualifying",
+    "body": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell. Max Verstappen won from Lando Norris and Oscar Piastri. Verstappen held off both Mercedes drivers at various points before they fell away in the closing laps. A Perez–Camara collision prompted a safety-car period. The model overestimated Ferrari in qualifying and race order. Bearman’s non-representative tow lap inflated the raw qualifying gap error. Albon did not start (brake damage); he is excluded from finishers-only error. McLaren, Mercedes, Red Bull, Ferrari, Racing Bulls, Haas and Audi declared 13 components, including venue-specific low-drag options.",
+    "tags": [
+      "LasVegas",
+      "2026",
+      "prediction review",
+      "upgrades"
+    ]
+  },
+  {
+    "round": 22,
+    "circuit": "Qatar",
+    "date": "2026-11-29",
+    "headline": "Antonelli wins in Qatar after Mercedes front-row lockout",
+    "body": "George Russell qualified first (1:21.695), ahead of Andrea Kimi Antonelli and Lando Norris. Andrea Kimi Antonelli won from George Russell and Oscar Piastri. Russell sustained damage from debris; Antonelli recovered from a stacked pit stop to win by 31.476 seconds. The damage complicates any comparison of the two Mercedes cars. The model captured qualifying order fairly well but systematically underestimated most qualifying gaps; the interval coverage was low. Ferrari was again overpredicted in race order. Russell’s debris damage complicates a direct teammate pace comparison. Audi declared a revised front brake-duct deflector.",
+    "tags": [
+      "Qatar",
+      "2026",
+      "prediction review",
+      "upgrades"
+    ]
+  },
+  {
+    "round": 23,
+    "circuit": "AbuDhabi",
+    "date": "2026-12-06",
+    "headline": "Hadjar takes maiden pole; Verstappen wins season finale",
+    "body": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell. Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole. The closest qualifying gap comparison of the three rounds; the model missed Hadjar’s pole, but ranked Verstappen second in the race forecast. Race order is not a pure pace measurement. Mercedes, Red Bull and Audi declared three components, including follow-up front-wing and brake-duct geometry.",
+    "tags": [
+      "AbuDhabi",
+      "2026",
+      "prediction review",
+      "upgrades"
+    ]
   }
 ]

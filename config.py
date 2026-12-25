@@ -278,6 +278,18 @@ GRID_PENALTIES = {
         "BOR": {"penalty":"Ten-place PU grid drop", "note":"Additional PU elements; started P19.", "known_at_prediction_time":False, "source":"FIA Brazil 2026 Doc 59 final starting grid"},
     },
 
+    21: {
+        "ANT": {"penalty":"5-place PU grid penalty", "note":"P1 in qualifying, P6 on final grid.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"},
+        "PIA": {"penalty":"10-place PU grid penalty", "note":"P7 in qualifying, P17 on final grid.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"},
+        "SAI": {"penalty":"10-place PU grid penalty", "note":"P14 in qualifying, P20 on final grid.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"},
+        "STR": {"penalty":"10-place PU grid penalty", "note":"P20 in qualifying, P21 on final grid.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"},
+        "BEA": {"penalty":"35-place PU grid penalty", "note":"Permitted to start P22; qualifying tow for Camara.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"},
+    },
+    22: {
+        "PER": {"penalty":"5-place grid penalty", "note":"Collision in Las Vegas; remained P22 on final Qatar grid.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/qatar-grand-prix/final-starting-grid"},
+        "CAM": {"penalty":"3-place grid penalty", "note":"Impeding in qualifying; P15 to P18.", "known_at_prediction_time":False, "source":"https://tracinginsights.com/fia-docs/2026/qatar-grand-prix/final-starting-grid"},
+    },
+
 }
 
 DRIVER_SUBSTITUTIONS = {

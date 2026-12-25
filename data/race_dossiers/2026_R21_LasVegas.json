@@ -10,7 +10,7 @@
       "Q",
       "R"
     ],
-    "coverage": "classification_only"
+    "coverage": "telemetry_and_classification"
   },
   "weekend_summary": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell. Max Verstappen won from Lando Norris and Oscar Piastri. Verstappen held off both Mercedes drivers at various points before they fell away in the closing laps. A Perez–Camara collision prompted a safety-car period.",
   "sessions": {
@@ -21,6 +21,12 @@
           "text": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell.",
           "source_refs": [
             "classification_q"
+          ]
+        },
+        {
+          "text": "Bearman qualified with a tow-focused run for Camara after a PU penalty; not representative of maximum pace.",
+          "source_refs": [
+            "haas_tow"
           ]
         }
       ]
@@ -34,25 +40,51 @@
             "classification_r",
             "race_report"
           ]
+        },
+        {
+          "text": "Albon did not start after brake damage; excluded from finishers-only evaluation.",
+          "source_refs": [
+            "williams_dns"
+          ]
         }
       ]
     }
   },
   "performance_snapshot": {
-    "source": "classification_archive",
-    "status": "No FastF1 fingerprints yet"
+    "source": "committed_fingerprints",
+    "status": "Hydrated from Q/R session stores when loaded"
   },
   "upgrade_review_status": "reviewed_declarations",
   "prediction_review": {
-    "status": "unavailable",
-    "overall_assessment": "No contemporaneous forecast was archived. Retrospective modelling is pending completion of verified telemetry history."
+    "status": "available",
+    "prediction_references": [
+      "store/predictions/2026_LasVegas_quali_prediction.json",
+      "store/predictions/2026_LasVegas_race_prediction.json"
+    ],
+    "overall_assessment": "Retrospective earlier-round-only diagnostic, generated after the weekend. Qualifying MAE 2.46 places, gap MAE 0.951s, interval coverage 16/22; race order MAE 4.18 places (4.11 among 18 finishers). The model overestimated Ferrari in qualifying and race order. Bearman’s non-representative tow lap inflated the raw qualifying gap error. Albon did not start (brake damage); he is excluded from finishers-only error.",
+    "metrics": {
+      "qualifying_mae_places": 2.455,
+      "qualifying_gap_mae_s": 0.951,
+      "qualifying_range_hits": 16,
+      "qualifying_range_total": 22,
+      "qualifying_gap_mae_excluding_bearman_s": 0.409,
+      "race_mae_places": 4.182,
+      "race_mae_finishers_only_places": 4.111,
+      "race_finishers": 18
+    }
   },
   "knowledge_limits": [
     {
-      "text": "The committed classification is observed results only. Telemetry, representative pace, stint/sector analysis and ERS inference are unavailable for this weekend."
+      "text": "Q/R fingerprints, telemetry extracts and classifications are committed. Pace and ERS signals are inferred; classification, stint context and representative pace are distinct evidence. Forecasts are retrospective, not live pre-weekend predictions."
     },
     {
       "text": "FIA documented 13 component declarations, grouped into 8 entries; specifications declared are not proof of race use or measured gains. PU changes require separate evidence."
+    },
+    {
+      "text": "FIA final ADUO review awarded no additional upgrade opportunities; a fresh PU element or grid penalty is not proof of a new homologated performance specification.",
+      "source_refs": [
+        "fia_aduo_final"
+      ]
     }
   ],
   "entities": {
@@ -99,6 +131,36 @@
       "publisher": "FIA",
       "title": "FIA Las Vegas Doc 9 (2026-11-19)",
       "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_car_presentation_submissions.pdf"
+    },
+    {
+      "id": "fia_grid",
+      "publisher": "FIA",
+      "title": "Final starting grid R21",
+      "url": "https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"
+    },
+    {
+      "id": "fia_aduo_final",
+      "publisher": "FIA",
+      "title": "Third and final 2026 ADUO review",
+      "url": "https://www.fia.com/news/fia-announces-aduo-results-following-third-review-periods-2026"
+    },
+    {
+      "id": "latentlap_session_store",
+      "publisher": "LatentLap",
+      "title": "Committed Q/R fingerprints",
+      "url": "store/2026_R21_Q.json + store/2026_R21_R.json"
+    },
+    {
+      "id": "haas_tow",
+      "publisher": "Haas",
+      "title": "Las Vegas qualifying recap",
+      "url": "https://www.haasf1team.com/news/las-vegas-grand-prix-qualifying-recap-2"
+    },
+    {
+      "id": "williams_dns",
+      "publisher": "Williams",
+      "title": "Las Vegas race report",
+      "url": "https://www.williamsf1.com/articles/f2271f9d-3d1f-4665-9119-07454914b5c6/report-las-vegas-grand-prix-2026"
     }
   ],
   "upgrades_and_technical_context": [
@@ -196,6 +258,38 @@
       "declared_parts": 1,
       "source_refs": [
         "fia_upgrades"
+      ]
+    }
+  ],
+  "grid_penalty_context": [
+    {
+      "text": "ANT: 5-place PU grid penalty. P1 in qualifying, P6 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "PIA: 10-place PU grid penalty. P7 in qualifying, P17 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "SAI: 10-place PU grid penalty. P14 in qualifying, P20 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "STR: 10-place PU grid penalty. P20 in qualifying, P21 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "BEA: 35-place PU grid penalty. Permitted to start P22; qualifying tow for Camara.",
+      "source_refs": [
+        "fia_grid"
       ]
     }
   ]
