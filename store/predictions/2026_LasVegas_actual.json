@@ -1,0 +1,156 @@
+[
+  {
+    "driver": "VER",
+    "pos": 1,
+    "gap_s": 0.0,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "NOR",
+    "pos": 2,
+    "gap_s": 0.639,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "PIA",
+    "pos": 3,
+    "gap_s": 1.529,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "ANT",
+    "pos": 4,
+    "gap_s": 2.574,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "GAS",
+    "pos": 5,
+    "gap_s": 2.927,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "COL",
+    "pos": 6,
+    "gap_s": 7.955,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HAM",
+    "pos": 7,
+    "gap_s": 12.795,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "SAI",
+    "pos": 8,
+    "gap_s": 12.938,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "RUS",
+    "pos": 9,
+    "gap_s": 13.192,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "LEC",
+    "pos": 10,
+    "gap_s": 17.554,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HUL",
+    "pos": 11,
+    "gap_s": 22.72,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "BOR",
+    "pos": 12,
+    "gap_s": 28.602,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "BEA",
+    "pos": 13,
+    "gap_s": 28.843,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "LAW",
+    "pos": 14,
+    "gap_s": 36.588,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "HAD",
+    "pos": 15,
+    "gap_s": 46.488,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "CAM",
+    "pos": 16,
+    "gap_s": 47.814,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "STR",
+    "pos": 17,
+    "gap_s": 68.353,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "BOT",
+    "pos": 18,
+    "gap_s": 71.673,
+    "laps_down": 0,
+    "status": "Finished"
+  },
+  {
+    "driver": "ALO",
+    "pos": 19,
+    "gap_s": null,
+    "laps_down": 1,
+    "status": "Retired"
+  },
+  {
+    "driver": "LIN",
+    "pos": 20,
+    "gap_s": null,
+    "laps_down": 31,
+    "status": "Retired"
+  },
+  {
+    "driver": "PER",
+    "pos": 21,
+    "gap_s": null,
+    "laps_down": 33,
+    "status": "Retired"
+  },
+  {
+    "driver": "ALB",
+    "pos": 22,
+    "gap_s": null,
+    "laps_down": 50,
+    "status": "Did not start"
+  }
+]

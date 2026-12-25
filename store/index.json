@@ -502,5 +502,29 @@
     "prediction_eligible": false,
     "pace_context": "wet_or_mixed",
     "prediction_exclusion_reason": "Sao Paulo GP changed from intermediates to slicks and back to intermediates; not representative dry race pace."
+  },
+  "2026_R21_Q": {
+    "circuit_name": "LasVegas",
+    "circuit_type": "power",
+    "race_round": 21,
+    "year": 2026,
+    "session_type": "Q",
+    "n_fingerprints": 22,
+    "path": "2026_R21_Q.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
+  },
+  "2026_R21_R": {
+    "circuit_name": "LasVegas",
+    "circuit_type": "power",
+    "race_round": 21,
+    "year": 2026,
+    "session_type": "R",
+    "n_fingerprints": 21,
+    "path": "2026_R21_R.json",
+    "prediction_eligible": true,
+    "pace_context": "unflagged",
+    "prediction_exclusion_reason": ""
   }
 }
