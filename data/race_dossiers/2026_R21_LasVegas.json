@@ -1,0 +1,296 @@
+{
+  "review_status": "approved",
+  "metadata": {
+    "year": 2026,
+    "round": 21,
+    "circuit": "LasVegas",
+    "date": "2026-11-22",
+    "weekend_type": "standard",
+    "sessions_available": [
+      "Q",
+      "R"
+    ],
+    "coverage": "telemetry_and_classification"
+  },
+  "weekend_summary": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell. Max Verstappen won from Lando Norris and Oscar Piastri. Verstappen held off both Mercedes drivers at various points before they fell away in the closing laps. A Perez–Camara collision prompted a safety-car period.",
+  "sessions": {
+    "Q": {
+      "summary": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell.",
+      "key_moments": [
+        {
+          "text": "Andrea Kimi Antonelli qualified first (1:33.893), ahead of Max Verstappen and George Russell.",
+          "source_refs": [
+            "classification_q"
+          ]
+        },
+        {
+          "text": "Bearman qualified with a tow-focused run for Camara after a PU penalty; not representative of maximum pace.",
+          "source_refs": [
+            "haas_tow"
+          ]
+        }
+      ]
+    },
+    "R": {
+      "summary": "Max Verstappen won from Lando Norris and Oscar Piastri. Verstappen held off both Mercedes drivers at various points before they fell away in the closing laps. A Perez–Camara collision prompted a safety-car period.",
+      "key_moments": [
+        {
+          "text": "Max Verstappen won from Lando Norris and Oscar Piastri. Verstappen held off both Mercedes drivers at various points before they fell away in the closing laps. A Perez–Camara collision prompted a safety-car period.",
+          "source_refs": [
+            "classification_r",
+            "race_report"
+          ]
+        },
+        {
+          "text": "Albon did not start after brake damage; excluded from finishers-only evaluation.",
+          "source_refs": [
+            "williams_dns"
+          ]
+        }
+      ]
+    }
+  },
+  "performance_snapshot": {
+    "source": "committed_fingerprints",
+    "status": "Hydrated from Q/R session stores when loaded"
+  },
+  "upgrade_review_status": "reviewed_declarations",
+  "prediction_review": {
+    "status": "available",
+    "prediction_references": [
+      "store/predictions/2026_LasVegas_quali_prediction.json",
+      "store/predictions/2026_LasVegas_race_prediction.json"
+    ],
+    "overall_assessment": "Retrospective earlier-round-only diagnostic, generated after the weekend. Qualifying MAE 2.46 places, gap MAE 0.951s, interval coverage 16/22; race order MAE 4.18 places (4.11 among 18 finishers). The model overestimated Ferrari in qualifying and race order. Bearman’s non-representative tow lap inflated the raw qualifying gap error. Albon did not start (brake damage); he is excluded from finishers-only error.",
+    "metrics": {
+      "qualifying_mae_places": 2.455,
+      "qualifying_gap_mae_s": 0.951,
+      "qualifying_range_hits": 16,
+      "qualifying_range_total": 22,
+      "qualifying_gap_mae_excluding_bearman_s": 0.409,
+      "race_mae_places": 4.182,
+      "race_mae_finishers_only_places": 4.111,
+      "race_finishers": 18
+    }
+  },
+  "knowledge_limits": [
+    {
+      "text": "Q/R fingerprints, telemetry extracts and classifications are committed. Pace and ERS signals are inferred; classification, stint context and representative pace are distinct evidence. Forecasts are retrospective, not live pre-weekend predictions."
+    },
+    {
+      "text": "FIA documented 13 component declarations, grouped into 8 entries; specifications declared are not proof of race use or measured gains. PU changes require separate evidence."
+    },
+    {
+      "text": "FIA final ADUO review awarded no additional upgrade opportunities; a fresh PU element or grid penalty is not proof of a new homologated performance specification.",
+      "source_refs": [
+        "fia_aduo_final"
+      ]
+    }
+  ],
+  "entities": {
+    "drivers": [
+      "ANT",
+      "VER",
+      "RUS",
+      "NOR",
+      "PIA",
+      "CAM"
+    ],
+    "teams": [
+      "Mercedes",
+      "Red Bull",
+      "McLaren"
+    ],
+    "topics": [
+      "qualifying",
+      "race",
+      "classification"
+    ]
+  },
+  "sources": [
+    {
+      "id": "classification_q",
+      "publisher": "Jolpica",
+      "title": "Qualifying classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/21/qualifying.json"
+    },
+    {
+      "id": "classification_r",
+      "publisher": "Jolpica",
+      "title": "Race classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/21/results.json"
+    },
+    {
+      "id": "race_report",
+      "publisher": "Formula 1",
+      "title": "Race report",
+      "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX"
+    },
+    {
+      "id": "fia_upgrades",
+      "publisher": "FIA",
+      "title": "FIA Las Vegas Doc 9 (2026-11-19)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_car_presentation_submissions.pdf"
+    },
+    {
+      "id": "fia_grid",
+      "publisher": "FIA",
+      "title": "Final starting grid R21",
+      "url": "https://tracinginsights.com/fia-docs/2026/las-vegas-grand-prix/final-starting-grid"
+    },
+    {
+      "id": "fia_aduo_final",
+      "publisher": "FIA",
+      "title": "Third and final 2026 ADUO review",
+      "url": "https://www.fia.com/news/fia-announces-aduo-results-following-third-review-periods-2026"
+    },
+    {
+      "id": "latentlap_session_store",
+      "publisher": "LatentLap",
+      "title": "Committed Q/R fingerprints",
+      "url": "store/2026_R21_Q.json + store/2026_R21_R.json"
+    },
+    {
+      "id": "haas_tow",
+      "publisher": "Haas",
+      "title": "Las Vegas qualifying recap",
+      "url": "https://www.haasf1team.com/news/las-vegas-grand-prix-qualifying-recap-2"
+    },
+    {
+      "id": "williams_dns",
+      "publisher": "Williams",
+      "title": "Las Vegas race report",
+      "url": "https://www.williamsf1.com/articles/f2271f9d-3d1f-4665-9119-07454914b5c6/report-las-vegas-grand-prix-2026"
+    }
+  ],
+  "upgrades_and_technical_context": [
+    {
+      "team": "McLaren",
+      "category": "persistent",
+      "significance": "medium",
+      "text": "Floor furniture package: Revised floor board/edge and rear floor furniture intended to condition underfloor and diffuser flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Revised floor board/edge and rear floor furniture intended to condition underfloor and diffuser flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 2,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Mercedes",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Low-drag rear wing, mirror stay and rear-corner configuration: Winglet removal, trimmed mirror support and revised rear-corner winglets target the Las Vegas load/drag balance. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Winglet removal, trimmed mirror support and revised rear-corner winglets target the Las Vegas load/drag balance. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 3,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Mercedes",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Narrower engine-cover outlet: Reduced cooling demand allowed a narrower outlet option. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Reduced cooling demand allowed a narrower outlet option. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Red Bull",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Front-wing endplate dive-plane revision: Lower and shorter dive-plane intended to stabilise outboard front-wing and downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Lower and shorter dive-plane intended to stabilise outboard front-wing and downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Ferrari",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Low-drag floor-board revision: Single vertical element aims to trade some load for lower drag at Las Vegas. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Single vertical element aims to trade some load for lower drag at Las Vegas. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "VCARB",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Low-load floor, rear-corner and front-wing options: Shorter floor-board elements, revised rear-drum winglets and reduced flap chord/incidence tailor drag and balance. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Shorter floor-board elements, revised rear-drum winglets and reduced flap chord/incidence tailor drag and balance. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 3,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Haas",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Alternative Straight Mode rear-wing arrangement: Declared evaluation of an alternate Straight Mode deployment mechanism; carryover unverified. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Declared evaluation of an alternate Straight Mode deployment mechanism; carryover unverified. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Audi",
+      "category": "circuit_specific",
+      "significance": "minor",
+      "text": "Las Vegas rear brake-duct deflector: Rear-corner geometry tailored to the venue efficiency target. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Rear-corner geometry tailored to the venue efficiency target. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    }
+  ],
+  "grid_penalty_context": [
+    {
+      "text": "ANT: 5-place PU grid penalty. P1 in qualifying, P6 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "PIA: 10-place PU grid penalty. P7 in qualifying, P17 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "SAI: 10-place PU grid penalty. P14 in qualifying, P20 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "STR: 10-place PU grid penalty. P20 in qualifying, P21 on final grid.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    },
+    {
+      "text": "BEA: 35-place PU grid penalty. Permitted to start P22; qualifying tow for Camara.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    }
+  ]
+}

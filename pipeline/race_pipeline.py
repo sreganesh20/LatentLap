@@ -279,6 +279,7 @@ def run_race_pipeline(
     save:                 bool = True,
     verbose:              bool = True,
     circuit_cfg_override: dict = None,
+    require_real:         bool = True,
 ) -> dict:
 
     circuit_cfg  = circuit_cfg_override or CIRCUITS.get(circuit_name)
@@ -303,6 +304,11 @@ def run_race_pipeline(
         circuit_cfg     = circuit_cfg,
         force_synthetic = force_synthetic,
     )
+
+    if require_real and not force_synthetic and (
+        ref_df.empty or ref_df["Source"].iloc[0] != "FastF1"
+    ):
+        raise RuntimeError("Real reference telemetry unavailable; refusing analytical ingestion.")
 
     # ── Stage 2: Segment the track ────────────────────────
     print("\n[2/5] Segmenting track...")
@@ -331,6 +337,7 @@ def run_race_pipeline(
         cache_dir = os.path.abspath(
             os.path.join(os.path.dirname(__file__), "..", "cache")
         )
+        os.makedirs(cache_dir, exist_ok=True)
         fastf1.Cache.enable_cache(cache_dir)
         full_session = fastf1.get_session(
             circuit_cfg["fastf1_year"],

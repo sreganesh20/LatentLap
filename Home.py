@@ -23,6 +23,7 @@ from app.data_loader import (
 )
 from app.ui import inject_global_css, intent_grid, methodology_strip, section_header
 from config import CIRCUITS
+from data.closeout import closeout_rounds
 
 
 st.set_page_config(
@@ -38,7 +39,9 @@ inject_global_css()
 circuit_map = get_circuits_with_data()
 driver_standings = get_driver_standings()
 constructor_standings = get_constructor_standings()
-latest_completed_round = max(circuit_map.keys()) if circuit_map else 0
+latest_completed_round = max(circuit_map.keys(), default=0)
+observed_rounds = closeout_rounds()
+latest_classified_round = max([*circuit_map, *observed_rounds], default=0)
 
 predicted_circuits = list_available_predictions()
 latest_prediction_circuit = (
@@ -205,7 +208,7 @@ methodology_strip(
 section_header(
     "Current state",
     "The 2026 season in LatentLap",
-    "A compact checkpoint of what has been analysed and what the model currently expects next.",
+    "Final classifications and the separate coverage of telemetry-derived analysis.",
 )
 
 driver_leader = driver_standings[0] if driver_standings else None
@@ -226,21 +229,21 @@ state_html = f"""
 <div class="ll-state-card">
     <div>
         <div class="ll-kicker">Season state</div>
-        <h3>Round {latest_completed_round} analysed</h3>
+        <h3>2026 · {latest_classified_round} / 23 rounds classified</h3>
         <p class="ll-card-copy">
-            Latest completed timing and race data currently committed to the analytical store.
+            Telemetry-derived analysis is available through round {latest_completed_round}; later classifications are included separately when available.
         </p>
         <div class="ll-state-grid">
             <div class="ll-stat">
-                <div class="label">Rounds</div>
-                <div class="value">{latest_completed_round} / 23</div>
+                <div class="label">Rounds analysed</div>
+                <div class="value">{len(circuit_map)} / 23</div>
             </div>
             <div class="ll-stat">
-                <div class="label">Drivers' leader</div>
+                <div class="label">Drivers' champion</div>
                 <div class="value">{driver_value}</div>
             </div>
             <div class="ll-stat">
-                <div class="label">Constructors' leader</div>
+                <div class="label">Constructors' champion</div>
                 <div class="value">{constructor_value}</div>
             </div>
         </div>
@@ -273,7 +276,7 @@ if latest_prediction and latest_prediction_circuit:
     pred_html = (
         '<div class="ll-pred-card">'
         '<div>'
-        '<div class="ll-kicker">Latest forecast</div>'
+        '<div class="ll-kicker">Archived forecast</div>'
         f'<h3>{html.escape(latest_prediction_circuit)} · Expected qualifying pace</h3>'
         f'<p class="ll-card-copy">Overall model confidence {confidence:.0%}</p>'
         + ''.join(row_html)
@@ -288,7 +291,7 @@ else:
     pred_html = """
 <div class="ll-pred-card">
     <div>
-        <div class="ll-kicker">Latest forecast</div>
+        <div class="ll-kicker">Archived forecast</div>
         <h3>No prediction stored yet</h3>
         <p class="ll-card-copy">The next forecast will appear here once it has been generated and committed.</p>
     </div>
@@ -301,10 +304,22 @@ st.markdown(
 )
 
 
+if observed_rounds:
+    with st.expander("Final 2026 championship standings"):
+        st.caption("Observed final standings · Jolpica · Round 23")
+        left, right = st.columns(2)
+        with left:
+            st.markdown("**Drivers**")
+            st.dataframe(driver_standings, hide_index=True, use_container_width=True)
+        with right:
+            st.markdown("**Constructors**")
+            st.dataframe(constructor_standings, hide_index=True, use_container_width=True)
+
+
 st.markdown(
     f"""
 <div class="ll-footer">
-    LatentLap · F1 2026 telemetry analytics · Data through Round {latest_completed_round} · Built on FastF1<br>
+    LatentLap · F1 2026 telemetry analytics · Classifications through R{latest_classified_round} · Telemetry analysis through R{latest_completed_round} · Built on FastF1<br>
     Public telemetry and results are observed inputs. Derived, inferred, assumed, optimised and predicted outputs are labelled by role.
 </div>
     """,

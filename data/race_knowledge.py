@@ -306,6 +306,21 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
     if dossier.get("weekend_summary"):
         out.append(f"WEEKEND STORY: {dossier['weekend_summary']}")
 
+    if meta.get("coverage") in ("classification_only", "telemetry_and_classification"):
+        from data.closeout import closeout_rounds
+        observed = closeout_rounds().get(meta["round"], {}).get("sessions", {})
+        if meta.get("coverage") == "classification_only":
+            out.append("CLASSIFICATION-ONLY COVERAGE: telemetry, inferred pace, sector, stint and ERS metrics are not yet available.")
+        else:
+            out.append("CLASSIFICATION AND TELEMETRY COVERAGE: observed classifications and derived pace are separate evidence.")
+        for session in ("Q", "R"):
+            rows = observed.get(session, {}).get("rows", [])
+            if rows:
+                out.append(f"OBSERVED {session} CLASSIFICATION (Jolpica):")
+                for row in rows:
+                    detail = " / ".join(str(row.get(k) or "—") for k in ("Q1", "Q2", "Q3")) if session == "Q" else f"{row['status']}; {row['laps']} laps; grid {row['grid']}; {row['points']:g} points"
+                    out.append(f"  P{row['pos']} {row['code']} — {row['name']} — {row['team']} — {detail}")
+
     # Race results are a different evidence type from representative pace. For
     # race-result/recap questions, put the deterministic official classification
     # ahead of narrative and pace evidence so the LLM cannot mistake a pace
@@ -318,7 +333,7 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
             "result", "classification", "dnf", "retire", "race",
         )
     )
-    if wants_race_results:
+    if wants_race_results and meta.get("coverage") not in ("classification_only", "telemetry_and_classification"):
         race_snap = ((dossier.get("performance_snapshot") or {}).get("sessions") or {}).get("R")
         result_rows = (race_snap or {}).get("results") or []
         if result_rows:
@@ -352,11 +367,14 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
     # cannot be overshadowed by season-level PU/update summaries later in the prompt.
     if any(word in q for word in ("upgrade", "development", "floor", "wing", "technical", "aduo")):
         upgrade_items = dossier.get("upgrades_and_technical_context") or []
-        out.append(
-            f"AUTHORITATIVE WEEKEND UPGRADE INVENTORY: {len(upgrade_items)} reviewed entries. "
-            "This list defines what arrived at this event; PU/ADUO and chassis/aero entries "
-            "are separate categories."
-        )
+        if dossier.get("upgrade_review_status") == "pending":
+            out.append("FIA UPGRADE INVENTORY NOT YET REVIEWED; do not infer that no upgrades arrived.")
+        else:
+            out.append(
+                f"AUTHORITATIVE WEEKEND UPGRADE INVENTORY: {len(upgrade_items)} reviewed entries. "
+                "This list defines what arrived at this event; PU/ADUO and chassis/aero entries "
+                "are separate categories."
+            )
         for item in upgrade_items:
             if isinstance(item, str):
                 out.append(f"  - {item}")
@@ -481,6 +499,12 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
         if technical:
             out.append("REPORTED UPGRADE INTENT:")
             out.extend(f"  - {line}" for line in technical[:12])
+
+    if any(word in q for word in ("grid", "penalty", "penalties", "race", "start")):
+        penalties = _flatten_items(dossier.get("grid_penalty_context"))
+        if penalties:
+            out.append("GRID PENALTY CONTEXT (not pace):")
+            out.extend(f"  - {line}" for line in penalties)
 
     pred = dossier.get("prediction_review") or {}
     if any(word in q for word in ("predict", "forecast", "model", "expected")) and pred:

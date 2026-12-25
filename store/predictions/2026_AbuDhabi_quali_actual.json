@@ -1,0 +1,134 @@
+[
+  {
+    "driver": "HAD",
+    "pos": 1,
+    "gap_s": 0.0,
+    "status": ""
+  },
+  {
+    "driver": "ANT",
+    "pos": 2,
+    "gap_s": 0.11699999999999022,
+    "status": ""
+  },
+  {
+    "driver": "RUS",
+    "pos": 3,
+    "gap_s": 0.20399999999999352,
+    "status": ""
+  },
+  {
+    "driver": "VER",
+    "pos": 4,
+    "gap_s": 0.2079999999999984,
+    "status": ""
+  },
+  {
+    "driver": "PIA",
+    "pos": 5,
+    "gap_s": 0.26599999999999113,
+    "status": ""
+  },
+  {
+    "driver": "HAM",
+    "pos": 6,
+    "gap_s": 0.26899999999999125,
+    "status": ""
+  },
+  {
+    "driver": "NOR",
+    "pos": 7,
+    "gap_s": 0.35299999999999443,
+    "status": ""
+  },
+  {
+    "driver": "LEC",
+    "pos": 8,
+    "gap_s": 0.4339999999999975,
+    "status": ""
+  },
+  {
+    "driver": "LIN",
+    "pos": 9,
+    "gap_s": 0.7569999999999908,
+    "status": ""
+  },
+  {
+    "driver": "LAW",
+    "pos": 10,
+    "gap_s": 1.0969999999999942,
+    "status": ""
+  },
+  {
+    "driver": "GAS",
+    "pos": 11,
+    "gap_s": 1.2129999999999939,
+    "status": ""
+  },
+  {
+    "driver": "HUL",
+    "pos": 12,
+    "gap_s": 1.2539999999999907,
+    "status": ""
+  },
+  {
+    "driver": "COL",
+    "pos": 13,
+    "gap_s": 1.36399999999999,
+    "status": ""
+  },
+  {
+    "driver": "BEA",
+    "pos": 14,
+    "gap_s": 1.5919999999999987,
+    "status": ""
+  },
+  {
+    "driver": "SAI",
+    "pos": 15,
+    "gap_s": 1.8449999999999989,
+    "status": ""
+  },
+  {
+    "driver": "BOR",
+    "pos": 16,
+    "gap_s": 1.519999999999996,
+    "status": ""
+  },
+  {
+    "driver": "ALB",
+    "pos": 17,
+    "gap_s": 2.146000000000001,
+    "status": ""
+  },
+  {
+    "driver": "CAM",
+    "pos": 18,
+    "gap_s": 2.5019999999999953,
+    "status": ""
+  },
+  {
+    "driver": "ALO",
+    "pos": 19,
+    "gap_s": 2.557000000000002,
+    "status": ""
+  },
+  {
+    "driver": "STR",
+    "pos": 20,
+    "gap_s": 2.853999999999999,
+    "status": ""
+  },
+  {
+    "driver": "BOT",
+    "pos": 21,
+    "gap_s": 2.894999999999996,
+    "status": ""
+  },
+  {
+    "driver": "PER",
+    "pos": 22,
+    "gap_s": 3.0379999999999967,
+    "status": ""
+  }
+]

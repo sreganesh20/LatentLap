@@ -11,4 +11,9 @@ QUALIFYING_PACE_EXCLUSIONS = {
         "source": "https://www.formula1.com/en/latest/article/a-good-way-to-come-back-to-earth-antonelli-rues-very-stupid-mistake-during-azerbaijan-grand-prix-qualifying.2XUXR2KRfYXq5W76q4ibkd",
         "scope": "prediction_only",
     },
+    (2026, 21, "Q", "BEA"): {
+    "reason": "Grid penalty; qualifying focused on providing Camara a tow rather than representative pace.",
+    "source": "https://www.haasf1team.com/news/las-vegas-grand-prix-qualifying-recap-2",
+    "scope": "prediction_only",
+},
 }

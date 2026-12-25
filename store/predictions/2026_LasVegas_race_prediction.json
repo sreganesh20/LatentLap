@@ -1,0 +1,367 @@
+{
+  "circuit_name": "LasVegas",
+  "circuit_type": "power",
+  "race_round": 21,
+  "year": 2026,
+  "source": "race",
+  "pred_type": "race",
+  "overall_confidence": 0.5833984348742246,
+  "n_historical_races": 13,
+  "methodology_notes": [
+    "Sessions requested: R, S",
+    "Used 13 source session(s) after weighting/filtering",
+    "Target circuit type: power",
+    "Primary signal: lap_time_gap_pct",
+    "Harvest adjustment: not used for race/sprint-race fingerprints",
+    "Weighting: circuit similarity \u00d7 recency \u00d7 regulation epoch \u00d7 persistent upgrades \u00d7 session type \u00d7 fingerprint confidence",
+    "Earlier regulation regimes are down-weighted",
+    "Retrospective closeout forecast reconstructed after the weekend with earlier-round session history; not a contemporaneous pre-race prediction."
+  ],
+  "predictions": [
+    {
+      "driver_code": "LEC",
+      "team": "Ferrari",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 0.0,
+      "delta_range_low": -0.14740114373849725,
+      "delta_range_high": 0.14740114373849722,
+      "predicted_straight_gap_kph": -0.3603533873085235,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.6658984597193681,
+      "n_races_used": 6,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work."
+      ]
+    },
+    {
+      "driver_code": "VER",
+      "team": "Red Bull",
+      "pu_name": "RedBullFord",
+      "predicted_delta_s": 0.10477014451137244,
+      "delta_range_low": -0.03506215779663803,
+      "delta_range_high": 0.24460244681938292,
+      "predicted_straight_gap_kph": 2.2562738499838546,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.7007510862895301,
+      "n_races_used": 8,
+      "regulation_notes": [
+        "ADUO benchmark: best ICE on grid; chassis performance is a separate signal"
+      ]
+    },
+    {
+      "driver_code": "ANT",
+      "team": "Mercedes",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 0.14449654647466065,
+      "delta_range_low": -0.056630707365257674,
+      "delta_range_high": 0.34562380031457896,
+      "predicted_straight_gap_kph": 3.100502617424689,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.7097131828462271,
+      "n_races_used": 11,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "HAM",
+      "team": "Ferrari",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 0.20971032428266229,
+      "delta_range_low": -0.07579677472491318,
+      "delta_range_high": 0.49521742329023777,
+      "predicted_straight_gap_kph": -3.6505664649689917,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5949759211740685,
+      "n_races_used": 6,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work."
+      ]
+    },
+    {
+      "driver_code": "RUS",
+      "team": "Mercedes",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 0.4595533628744296,
+      "delta_range_low": 0.054827995482195205,
+      "delta_range_high": 0.864278730266664,
+      "predicted_straight_gap_kph": 1.2526496142454122,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5972611494722024,
+      "n_races_used": 9,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "NOR",
+      "team": "McLaren",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 0.4693091812371485,
+      "delta_range_low": 0.2829074072127614,
+      "delta_range_high": 0.6557109552615356,
+      "predicted_straight_gap_kph": 4.153517326185931,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5977338454561997,
+      "n_races_used": 3,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "PIA",
+      "team": "McLaren",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 0.7131771350263769,
+      "delta_range_low": 0.5399720542694892,
+      "delta_range_high": 0.8863822157832646,
+      "predicted_straight_gap_kph": 4.830070194286968,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.6247243282816263,
+      "n_races_used": 3,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "HAD",
+      "team": "Red Bull",
+      "pu_name": "RedBullFord",
+      "predicted_delta_s": 0.8707545517419633,
+      "delta_range_low": 0.4375498421215428,
+      "delta_range_high": 1.3039592613623836,
+      "predicted_straight_gap_kph": -0.08010834905481029,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5287705017748238,
+      "n_races_used": 5,
+      "regulation_notes": [
+        "ADUO benchmark: best ICE on grid; chassis performance is a separate signal"
+      ]
+    },
+    {
+      "driver_code": "LAW",
+      "team": "VCARB",
+      "pu_name": "RedBullFord",
+      "predicted_delta_s": 1.2430453175702252,
+      "delta_range_low": 1.1088812389202378,
+      "delta_range_high": 1.3772093962202125,
+      "predicted_straight_gap_kph": -0.4282153990378508,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.6985790722549121,
+      "n_races_used": 5,
+      "regulation_notes": [
+        "ADUO benchmark: best ICE on grid; chassis performance is a separate signal"
+      ]
+    },
+    {
+      "driver_code": "GAS",
+      "team": "Alpine",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 1.299242841127967,
+      "delta_range_low": 0.980991175407868,
+      "delta_range_high": 1.6174945068480662,
+      "predicted_straight_gap_kph": 6.0265757145145855,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.6269172114149111,
+      "n_races_used": 9,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "LIN",
+      "team": "VCARB",
+      "pu_name": "RedBullFord",
+      "predicted_delta_s": 1.3474436455004493,
+      "delta_range_low": 1.0685357156829807,
+      "delta_range_high": 1.6263515753179179,
+      "predicted_straight_gap_kph": 2.8737852421406966,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5977504502449829,
+      "n_races_used": 6,
+      "regulation_notes": [
+        "ADUO benchmark: best ICE on grid; chassis performance is a separate signal"
+      ]
+    },
+    {
+      "driver_code": "HUL",
+      "team": "Audi",
+      "pu_name": "Audi",
+      "predicted_delta_s": 1.5438140248615522,
+      "delta_range_low": 1.4213395377223932,
+      "delta_range_high": 1.6662885120007112,
+      "predicted_straight_gap_kph": -2.206229457454756,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.7072733619706146,
+      "n_races_used": 6,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Barcelona (R7), 2 allocated (>4% deficit). Reported as driveability/throttle-response work around the large turbocharger rather than a clearly measured outright power step."
+      ]
+    },
+    {
+      "driver_code": "BOR",
+      "team": "Audi",
+      "pu_name": "Audi",
+      "predicted_delta_s": 1.6101875137361656,
+      "delta_range_low": 1.2009403792204387,
+      "delta_range_high": 2.0194346482518926,
+      "predicted_straight_gap_kph": 0.6373123078400104,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5508753164393536,
+      "n_races_used": 6,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Barcelona (R7), 2 allocated (>4% deficit). Reported as driveability/throttle-response work around the large turbocharger rather than a clearly measured outright power step."
+      ]
+    },
+    {
+      "driver_code": "COL",
+      "team": "Alpine",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 1.6541353567577604,
+      "delta_range_low": 0.9909579621643707,
+      "delta_range_high": 2.31731275135115,
+      "predicted_straight_gap_kph": -2.0843902557348946,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5061770574450687,
+      "n_races_used": 7,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "SAI",
+      "team": "Williams",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 2.0088118836776023,
+      "delta_range_low": 1.6121985264973477,
+      "delta_range_high": 2.405425240857857,
+      "predicted_straight_gap_kph": -1.039170313434448,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5847845773844598,
+      "n_races_used": 8,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "ALB",
+      "team": "Williams",
+      "pu_name": "Mercedes",
+      "predicted_delta_s": 2.057431722089167,
+      "delta_range_low": 1.6881582393727967,
+      "delta_range_high": 2.426705204805537,
+      "predicted_straight_gap_kph": 3.94964241784463,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5936588859268226,
+      "n_races_used": 8,
+      "regulation_notes": [
+        "ADUO allocated, not deployed: ADUO upgrade allocated (1, 2\u20134% behind benchmark ICE) but not yet used. Fresh PU components fitted earlier in the season were treated as reliability measures rather than a performance homologation.",
+        "Compression ratio hot-test rule active from Monaco (R6) \u2014 loophole closed; pace advantage narrowed"
+      ]
+    },
+    {
+      "driver_code": "BEA",
+      "team": "Haas",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 2.098922650223059,
+      "delta_range_low": 1.5321229216110206,
+      "delta_range_high": 2.665722378835097,
+      "predicted_straight_gap_kph": -1.5733379995142764,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5703120778922597,
+      "n_races_used": 10,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work."
+      ]
+    },
+    {
+      "driver_code": "CAM",
+      "team": "Haas",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 2.098922650223059,
+      "delta_range_low": 1.348922650223059,
+      "delta_range_high": 2.848922650223059,
+      "predicted_straight_gap_kph": -1.5733379995142764,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.31367164284074284,
+      "n_races_used": 0,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work.",
+        "NO PERSONAL F1 PACE HISTORY: CAM forecast uses Haas teammate/car proxy (10 historical samples). Driver skill offset unknown; not a measured driver forecast."
+      ]
+    },
+    {
+      "driver_code": "PER",
+      "team": "Cadillac",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 2.682685332880727,
+      "delta_range_low": 2.051387828060687,
+      "delta_range_high": 3.313982837700767,
+      "predicted_straight_gap_kph": -3.2993617530805097,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5721277754674222,
+      "n_races_used": 11,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work."
+      ]
+    },
+    {
+      "driver_code": "ALO",
+      "team": "Aston Martin",
+      "pu_name": "Honda",
+      "predicted_delta_s": 2.8230086308923226,
+      "delta_range_low": 2.1290948261343874,
+      "delta_range_high": 3.5169224356502577,
+      "predicted_straight_gap_kph": -8.9364231061358,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5007548042676534,
+      "n_races_used": 7,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Zandvoort (R12), 2 allocated (>4% deficit). Updated RA626H targeted raw ICE power with minor battery changes; effect remains difficult to isolate from chassis/race context."
+      ]
+    },
+    {
+      "driver_code": "STR",
+      "team": "Aston Martin",
+      "pu_name": "Honda",
+      "predicted_delta_s": 3.399333322594112,
+      "delta_range_low": 2.232847239388551,
+      "delta_range_high": 4.565819405799673,
+      "predicted_straight_gap_kph": -3.7002350365306063,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.4434016127414453,
+      "n_races_used": 7,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Zandvoort (R12), 2 allocated (>4% deficit). Updated RA626H targeted raw ICE power with minor battery changes; effect remains difficult to isolate from chassis/race context."
+      ]
+    },
+    {
+      "driver_code": "BOT",
+      "team": "Cadillac",
+      "pu_name": "Ferrari",
+      "predicted_delta_s": 3.5043154395789915,
+      "delta_range_low": 2.827040384971921,
+      "delta_range_high": 4.181590494186063,
+      "predicted_straight_gap_kph": -4.65620764558136,
+      "predicted_harvest_ratio": 1.0,
+      "confidence": 0.5486532459282456,
+      "n_races_used": 10,
+      "regulation_notes": [
+        "Post-ADUO: ADUO upgrade 1 deployed at Austria (R8), 2 allocated (>4% deficit). ICE/fuel changes were reported as a modest performance step.",
+        "Post-second-ADUO: ADUO upgrade 2 deployed at Monza (R13), including the latest Ferrari PU specification and redesigned turbocharger work."
+      ]
+    }
+  ]
+}

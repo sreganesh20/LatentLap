@@ -29,6 +29,7 @@ from data.race_store import (  # noqa: E402
     load_stint_data as _load_stint_data,
     load_session_results as _load_session_results,
 )
+from data.closeout import closeout_rounds, load_closeout
 from data.upgrade_history import UPGRADE_HISTORY  # noqa: E402
 from config import (  # noqa: E402
     CARS,
@@ -158,6 +159,9 @@ def get_stint_data(race_round: int, session: str = "R", year: int = 2026) -> dic
 # ── Standings ─────────────────────────────────────────────
 @st.cache_data(ttl=3600)
 def get_driver_standings():
+    final = load_closeout().get("driver_standings", [])
+    if final:
+        return final
     try:
         r = requests.get(
             "https://api.jolpi.ca/ergast/f1/2026/driverStandings.json", timeout=10
@@ -183,6 +187,9 @@ def get_driver_standings():
 
 @st.cache_data(ttl=3600)
 def get_constructor_standings():
+    final = load_closeout().get("constructor_standings", [])
+    if final:
+        return final
     try:
         r = requests.get(
             "https://api.jolpi.ca/ergast/f1/2026/constructorStandings.json",
@@ -297,15 +304,20 @@ def _pu_timeline_event(team: str, pu: str, rnd: int, note: str, now_round: int) 
     }
 
 
+def latest_classified_round():
+    return max([current_round(), *closeout_rounds()], default=0)
+
+
+@st.cache_data(ttl=60)
 def get_upgrade_timeline():
     """Return the canonical chassis/aero + PU development timeline.
 
-    ``incoming`` is derived from the latest round in the analytical store; it
+    ``incoming`` is derived from the latest classified round; it
     is not manually maintained in a second upcoming-upgrades dictionary.
     """
     events = []
     round_to_circuit = _round_to_circuit()
-    now_round = current_round()
+    now_round = latest_classified_round()
 
     for upg in UPGRADE_HISTORY:
         rnd = upg["round"]

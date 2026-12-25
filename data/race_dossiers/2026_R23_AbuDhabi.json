@@ -1,0 +1,187 @@
+{
+  "review_status": "approved",
+  "metadata": {
+    "year": 2026,
+    "round": 23,
+    "circuit": "AbuDhabi",
+    "date": "2026-12-06",
+    "weekend_type": "standard",
+    "sessions_available": [
+      "Q",
+      "R"
+    ],
+    "coverage": "telemetry_and_classification"
+  },
+  "weekend_summary": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell. Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+  "sessions": {
+    "Q": {
+      "summary": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell.",
+      "key_moments": [
+        {
+          "text": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell.",
+          "source_refs": [
+            "classification_q"
+          ]
+        }
+      ]
+    },
+    "R": {
+      "summary": "Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+      "key_moments": [
+        {
+          "text": "Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+          "source_refs": [
+            "classification_r",
+            "race_report"
+          ]
+        }
+      ]
+    }
+  },
+  "performance_snapshot": {
+    "source": "committed_fingerprints",
+    "status": "Hydrated from Q/R session stores when loaded"
+  },
+  "upgrade_review_status": "reviewed_declarations",
+  "prediction_review": {
+    "status": "available",
+    "prediction_references": [
+      "store/predictions/2026_AbuDhabi_quali_prediction.json",
+      "store/predictions/2026_AbuDhabi_race_prediction.json"
+    ],
+    "overall_assessment": "Retrospective earlier-round-only diagnostic, generated after the weekend. Qualifying MAE 1.36 places, gap MAE 0.180s, interval coverage 19/22; race order MAE 2.54 places (2.10 among 19 finishers). The closest qualifying gap comparison of the three rounds; the model missed Hadjar’s pole, but ranked Verstappen second in the race forecast. Race order is not a pure pace measurement.",
+    "metrics": {
+      "qualifying_mae_places": 1.364,
+      "qualifying_gap_mae_s": 0.18,
+      "qualifying_range_hits": 19,
+      "qualifying_range_total": 22,
+      "race_mae_places": 2.545,
+      "race_mae_finishers_only_places": 2.105,
+      "race_finishers": 19
+    }
+  },
+  "knowledge_limits": [
+    {
+      "text": "Q/R fingerprints, telemetry extracts and classifications are committed. Pace and ERS signals are inferred; classification, stint context and representative pace are distinct evidence. Forecasts are retrospective, not live pre-weekend predictions."
+    },
+    {
+      "text": "FIA documented 3 component declarations, grouped into 3 entries; specifications declared are not proof of race use or measured gains. PU changes require separate evidence."
+    },
+    {
+      "text": "FIA final ADUO review awarded no additional upgrade opportunities; a fresh PU element or grid penalty is not proof of a new homologated performance specification.",
+      "source_refs": [
+        "fia_aduo_final"
+      ]
+    }
+  ],
+  "entities": {
+    "drivers": [
+      "HAD",
+      "ANT",
+      "RUS",
+      "VER",
+      "PIA",
+      "CAM"
+    ],
+    "teams": [
+      "Red Bull",
+      "Mercedes",
+      "McLaren"
+    ],
+    "topics": [
+      "qualifying",
+      "race",
+      "classification"
+    ]
+  },
+  "sources": [
+    {
+      "id": "classification_q",
+      "publisher": "Jolpica",
+      "title": "Qualifying classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying.json"
+    },
+    {
+      "id": "classification_r",
+      "publisher": "Jolpica",
+      "title": "Race classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/23/results.json"
+    },
+    {
+      "id": "race_report",
+      "publisher": "Formula 1",
+      "title": "Race report",
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+    },
+    {
+      "id": "fia_upgrades",
+      "publisher": "FIA",
+      "title": "FIA Abu Dhabi Doc 14 (2026-12-04)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf"
+    },
+    {
+      "id": "fia_grid",
+      "publisher": "FIA",
+      "title": "Final starting grid R23",
+      "url": "https://api.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_starting_grid.pdf"
+    },
+    {
+      "id": "fia_aduo_final",
+      "publisher": "FIA",
+      "title": "Third and final 2026 ADUO review",
+      "url": "https://www.fia.com/news/fia-announces-aduo-results-following-third-review-periods-2026"
+    },
+    {
+      "id": "latentlap_session_store",
+      "publisher": "LatentLap",
+      "title": "Committed Q/R fingerprints",
+      "url": "store/2026_R23_Q.json + store/2026_R23_R.json"
+    }
+  ],
+  "upgrades_and_technical_context": [
+    {
+      "team": "Mercedes",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Rear-wing endplate and flap-tip revision: Revised endplate and removal of flap-tip winglets change the load/drag difference between corner and straight modes. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Revised endplate and removal of flap-tip winglets change the load/drag difference between corner and straight modes. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Red Bull",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Raised front-wing dive-plane trial: Follow-up to the Las Vegas geometry, testing a higher endplate dive-plane for flow stability. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Follow-up to the Las Vegas geometry, testing a higher endplate dive-plane for flow stability. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Audi",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Front brake-duct deflector follow-up: Further iteration of the Qatar deflector to improve downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Further iteration of the Qatar deflector to improve downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    }
+  ],
+  "grid_penalty_context": [
+    {
+      "text": "FIA final grid lists no grid penalties.",
+      "source_refs": [
+        "fia_grid"
+      ]
+    }
+  ]
+}
