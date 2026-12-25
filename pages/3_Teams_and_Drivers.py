@@ -66,8 +66,10 @@ latest_round = current_round()
 page_header(
     "Season performance",
     "Teams & Drivers",
-    "Full-season pace, teammate battles, driver form and power-unit signals. The redesign changes how the analysis is organised — not how much of it you can see.",
+    "Pace, teammate battles, driver form and power-unit signals from the available analytical data.",
 )
+
+st.caption(f"Telemetry-based analytics cover {len(circuit_map)} rounds (latest R{latest_round}); classifications may extend further.")
 
 teams_tab, teammates_tab, drivers_tab, pu_tab = st.tabs(
     ["Teams", "Teammates", "Drivers", "Power Units"]

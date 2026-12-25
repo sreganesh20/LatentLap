@@ -1,0 +1,142 @@
+{
+  "review_status": "approved",
+  "metadata": {
+    "year": 2026,
+    "round": 23,
+    "circuit": "AbuDhabi",
+    "date": "2026-12-06",
+    "weekend_type": "standard",
+    "sessions_available": [
+      "Q",
+      "R"
+    ],
+    "coverage": "classification_only"
+  },
+  "weekend_summary": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell. Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+  "sessions": {
+    "Q": {
+      "summary": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell.",
+      "key_moments": [
+        {
+          "text": "Isack Hadjar qualified first (1:23.956), ahead of Andrea Kimi Antonelli and George Russell.",
+          "source_refs": [
+            "classification_q"
+          ]
+        }
+      ]
+    },
+    "R": {
+      "summary": "Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+      "key_moments": [
+        {
+          "text": "Max Verstappen won from Oscar Piastri and Andrea Kimi Antonelli. Verstappen recovered after struggling on medium tyres and passed Piastri for the lead late in the race. Hadjar took his first career pole.",
+          "source_refs": [
+            "classification_r",
+            "race_report"
+          ]
+        }
+      ]
+    }
+  },
+  "performance_snapshot": {
+    "source": "classification_archive",
+    "status": "No FastF1 fingerprints yet"
+  },
+  "upgrade_review_status": "reviewed_declarations",
+  "prediction_review": {
+    "status": "unavailable",
+    "overall_assessment": "No contemporaneous forecast was archived. Retrospective modelling is pending completion of verified telemetry history."
+  },
+  "knowledge_limits": [
+    {
+      "text": "The committed classification is observed results only. Telemetry, representative pace, stint/sector analysis and ERS inference are unavailable for this weekend."
+    },
+    {
+      "text": "FIA documented 3 component declarations, grouped into 3 entries; specifications declared are not proof of race use or measured gains. PU changes require separate evidence."
+    }
+  ],
+  "entities": {
+    "drivers": [
+      "HAD",
+      "ANT",
+      "RUS",
+      "VER",
+      "PIA",
+      "CAM"
+    ],
+    "teams": [
+      "Red Bull",
+      "Mercedes",
+      "McLaren"
+    ],
+    "topics": [
+      "qualifying",
+      "race",
+      "classification"
+    ]
+  },
+  "sources": [
+    {
+      "id": "classification_q",
+      "publisher": "Jolpica",
+      "title": "Qualifying classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying.json"
+    },
+    {
+      "id": "classification_r",
+      "publisher": "Jolpica",
+      "title": "Race classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/23/results.json"
+    },
+    {
+      "id": "race_report",
+      "publisher": "Formula 1",
+      "title": "Race report",
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+    },
+    {
+      "id": "fia_upgrades",
+      "publisher": "FIA",
+      "title": "FIA Abu Dhabi Doc 14 (2026-12-04)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf"
+    }
+  ],
+  "upgrades_and_technical_context": [
+    {
+      "team": "Mercedes",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Rear-wing endplate and flap-tip revision: Revised endplate and removal of flap-tip winglets change the load/drag difference between corner and straight modes. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Revised endplate and removal of flap-tip winglets change the load/drag difference between corner and straight modes. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Red Bull",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Raised front-wing dive-plane trial: Follow-up to the Las Vegas geometry, testing a higher endplate dive-plane for flow stability. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Follow-up to the Las Vegas geometry, testing a higher endplate dive-plane for flow stability. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    },
+    {
+      "team": "Audi",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Front brake-duct deflector follow-up: Further iteration of the Qatar deflector to improve downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Further iteration of the Qatar deflector to improve downstream flow. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    }
+  ]
+}

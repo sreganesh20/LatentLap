@@ -1,0 +1,116 @@
+{
+  "review_status": "approved",
+  "metadata": {
+    "year": 2026,
+    "round": 22,
+    "circuit": "Qatar",
+    "date": "2026-11-29",
+    "weekend_type": "standard",
+    "sessions_available": [
+      "Q",
+      "R"
+    ],
+    "coverage": "classification_only"
+  },
+  "weekend_summary": "George Russell qualified first (1:21.695), ahead of Andrea Kimi Antonelli and Lando Norris. Andrea Kimi Antonelli won from George Russell and Oscar Piastri. Russell sustained damage from debris; Antonelli recovered from a stacked pit stop to win by 31.476 seconds. The damage complicates any comparison of the two Mercedes cars.",
+  "sessions": {
+    "Q": {
+      "summary": "George Russell qualified first (1:21.695), ahead of Andrea Kimi Antonelli and Lando Norris.",
+      "key_moments": [
+        {
+          "text": "George Russell qualified first (1:21.695), ahead of Andrea Kimi Antonelli and Lando Norris.",
+          "source_refs": [
+            "classification_q"
+          ]
+        }
+      ]
+    },
+    "R": {
+      "summary": "Andrea Kimi Antonelli won from George Russell and Oscar Piastri. Russell sustained damage from debris; Antonelli recovered from a stacked pit stop to win by 31.476 seconds. The damage complicates any comparison of the two Mercedes cars.",
+      "key_moments": [
+        {
+          "text": "Andrea Kimi Antonelli won from George Russell and Oscar Piastri. Russell sustained damage from debris; Antonelli recovered from a stacked pit stop to win by 31.476 seconds. The damage complicates any comparison of the two Mercedes cars.",
+          "source_refs": [
+            "classification_r",
+            "race_report"
+          ]
+        }
+      ]
+    }
+  },
+  "performance_snapshot": {
+    "source": "classification_archive",
+    "status": "No FastF1 fingerprints yet"
+  },
+  "upgrade_review_status": "reviewed_declarations",
+  "prediction_review": {
+    "status": "unavailable",
+    "overall_assessment": "No contemporaneous forecast was archived. Retrospective modelling is pending completion of verified telemetry history."
+  },
+  "knowledge_limits": [
+    {
+      "text": "The committed classification is observed results only. Telemetry, representative pace, stint/sector analysis and ERS inference are unavailable for this weekend."
+    },
+    {
+      "text": "FIA documented 1 component declarations, grouped into 1 entries; specifications declared are not proof of race use or measured gains. PU changes require separate evidence."
+    }
+  ],
+  "entities": {
+    "drivers": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "CAM"
+    ],
+    "teams": [
+      "Mercedes",
+      "McLaren"
+    ],
+    "topics": [
+      "qualifying",
+      "race",
+      "classification"
+    ]
+  },
+  "sources": [
+    {
+      "id": "classification_q",
+      "publisher": "Jolpica",
+      "title": "Qualifying classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/22/qualifying.json"
+    },
+    {
+      "id": "classification_r",
+      "publisher": "Jolpica",
+      "title": "Race classification",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/22/results.json"
+    },
+    {
+      "id": "race_report",
+      "publisher": "Reuters",
+      "title": "Race report",
+      "url": "https://www.reuters.com/sports/formula1/antonelli-wins-qatar-debris-dashes-russells-hopes-2026-11-29/"
+    },
+    {
+      "id": "fia_upgrades",
+      "publisher": "FIA",
+      "title": "FIA Qatar Doc 12 (2026-11-27)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf"
+    }
+  ],
+  "upgrades_and_technical_context": [
+    {
+      "team": "Audi",
+      "category": "persistent",
+      "significance": "minor",
+      "text": "Front brake-duct lower deflector revision: Revised front-corner deflector intended to improve airflow downstream. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_intent": "Revised front-corner deflector intended to improve airflow downstream. Actual deployment/carryover and isolated lap-time effects remain unverified; no model weighting change.",
+      "reported_effect": null,
+      "declared_parts": 1,
+      "source_refs": [
+        "fia_upgrades"
+      ]
+    }
+  ]
+}

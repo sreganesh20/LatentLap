@@ -1,5 +1,6 @@
 LATENTLAP 2026 SEASON DIGEST
-(Real 2026 Formula 1 session data from FastF1. Figures are measured, except where marked as predictions.)
+Telemetry-derived analysis through R20; classifications through R23.
+Timing/results are observations. Fingerprint, ERS and pace signals are derived/inferred; forecasts are model outputs.
 
 DRIVER ROSTER (code — name — team):
   COL — Franco Colapinto — Alpine
@@ -29,31 +30,37 @@ DRIVER ROSTER (code — name — team):
   SAI — Carlos Sainz — Williams
 
 CONSTRUCTOR STANDINGS:
-  P1 Mercedes: 652 pts, 12 wins
-  P2 Ferrari: 510 pts, 2 wins
-  P3 Red Bull: 415 pts, 3 wins
-  P4 McLaren: 398 pts, 3 wins
-  P5 RB F1 Team: 114 pts, 0 wins
-  P6 Alpine F1 Team: 69 pts, 0 wins
-  P7 Haas F1 Team: 31 pts, 0 wins
-  P8 Audi: 28 pts, 0 wins
-  P9 Williams: 12 pts, 0 wins
+  P1 Mercedes: 736 pts, 13 wins
+  P2 Ferrari: 545 pts, 2 wins
+  P3 Red Bull: 485 pts, 5 wins
+  P4 McLaren: 484 pts, 3 wins
+  P5 RB F1 Team: 116 pts, 0 wins
+  P6 Alpine F1 Team: 89 pts, 0 wins
+  P7 Haas F1 Team: 32 pts, 0 wins
+  P8 Audi: 29 pts, 0 wins
+  P9 Williams: 16 pts, 0 wins
   P10 Aston Martin: 7 pts, 0 wins
   P11 Cadillac F1 Team: 0 pts, 0 wins
 
 DRIVER STANDINGS (top 12):
-  P1 Andrea Kimi Antonelli (Mercedes): 390 pts
-  P2 Max Verstappen (Red Bull): 279 pts
-  P3 George Russell (Mercedes): 262 pts
-  P4 Lewis Hamilton (Ferrari): 261 pts
-  P5 Charles Leclerc (Ferrari): 249 pts
-  P6 Lando Norris (McLaren): 246 pts
-  P7 Oscar Piastri (McLaren): 152 pts
-  P8 Isack Hadjar (Red Bull): 122 pts
-  P9 Liam Lawson (RB F1 Team): 89 pts
-  P10 Pierre Gasly (Alpine F1 Team): 42 pts
+  P1 Andrea Kimi Antonelli (Mercedes): 442 pts
+  P2 Max Verstappen (Red Bull): 341 pts
+  P3 George Russell (Mercedes): 294 pts
+  P4 Lando Norris (McLaren): 284 pts
+  P5 Lewis Hamilton (Ferrari): 283 pts
+  P6 Charles Leclerc (Ferrari): 262 pts
+  P7 Oscar Piastri (McLaren): 200 pts
+  P8 Isack Hadjar (Red Bull): 130 pts
+  P9 Liam Lawson (RB F1 Team): 91 pts
+  P10 Pierre Gasly (Alpine F1 Team): 54 pts
   P11 Arvid Lindblad (RB F1 Team): 38 pts
-  P12 Franco Colapinto (Alpine F1 Team): 27 pts
+  P12 Franco Colapinto (Alpine F1 Team): 35 pts
+
+CLOSEOUT CLASSIFICATIONS (Jolpica; not telemetry-derived):
+  R21 LasVegas: qualifying P1 ANT (1:33.893); race podium VER, NOR, PIA
+  R22 Qatar: qualifying P1 RUS (1:21.695); race podium ANT, RUS, PIA
+  R23 AbuDhabi: qualifying P1 HAD (1:23.956); race podium VER, PIA, ANT
+FIA chassis/aero declarations through R23 are recorded; no isolated performance gains or carryover asserted.
 
 GRAND PRIX QUALIFYING PACE (Q only; median % off session-fastest, lower = quicker):
   Mercedes: 0.197%
@@ -265,3 +272,15 @@ CONFIRMED UPGRADE TIMELINE:
   R19 Red Bull [persistent]: Sidepod / floor-to-sidepod junction aero refinement
   R19 VCARB [circuit specific]: Engine-cover exit and optional cooling louvre panels
   R20 McLaren [persistent]: Front/rear/beam wing and floor-furniture aerodynamic package
+  R21 Audi [circuit specific]: Las Vegas rear brake-duct deflector
+  R21 Ferrari [circuit specific]: Low-drag floor-board revision
+  R21 Haas [circuit specific]: Alternative Straight Mode rear-wing arrangement
+  R21 McLaren [persistent]: Floor furniture package
+  R21 Mercedes [circuit specific]: Low-drag rear wing, mirror stay and rear-corner configuration
+  R21 Mercedes [circuit specific]: Narrower engine-cover outlet
+  R21 Red Bull [persistent]: Front-wing endplate dive-plane revision
+  R21 VCARB [circuit specific]: Low-load floor, rear-corner and front-wing options
+  R22 Audi [persistent]: Front brake-duct lower deflector revision
+  R23 Audi [persistent]: Front brake-duct deflector follow-up
+  R23 Mercedes [persistent]: Rear-wing endplate and flap-tip revision
+  R23 Red Bull [persistent]: Raised front-wing dive-plane trial

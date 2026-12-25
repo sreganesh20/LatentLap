@@ -337,6 +337,42 @@ The default model is configured in `analysis/llm.py`.
 
 ---
 
+## 2026 season closeout
+
+The season ended at R23. The committed analytical fingerprints and telemetry extracts
+currently end at R20. The **separate** classification archive
+`store/2026_closeout_results.json` contains all six final-weekend Q/R classifications
+and final driver/constructor standings from Jolpica. The Race Analysis page displays
+classification-only weekends without inventing pace, ERS, sector or stint analytics.
+Jolpica dates use the API's published date convention (Las Vegas can differ from
+the local race date). The archive can be refreshed with:
+
+```bash
+python scripts/fetch_closeout_results.py
+python run.py build-digest
+```
+
+### Remaining analytical backfill
+
+Use a FastF1 installation with authorised access to the timing service or an existing
+local FastF1 cache. FastF1 3.10 may request F1 account authentication; configure that
+locally, never in committed files. Run one weekend at a time in order:
+
+```bash
+python run.py pipeline LasVegas
+python run.py race LasVegas
+python run.py extract-telemetry LasVegas
+# Repeat for Qatar and AbuDhabi.
+python run.py build-digest
+```
+
+Check each Q/R payload, driver coverage, session weather/pace-eligibility policy,
+and telemetry extract before committing. FIA chassis/aero declarations through R23
+are recorded; verify actual adoption/carryover before enabling prediction weights. Reconstruct forecasts only with strictly earlier-round
+inputs and a clear retrospective label; preserve existing historical forecast files.
+A missing real reference lap now aborts analytical ingestion rather than mixing a
+synthetic track reference into actual fingerprints.
+
 ## Weekend workflow
 
 A typical completed-weekend refresh is:

@@ -339,11 +339,14 @@ def build_season_digest():
     from config import CARS, PU_ADUO_UPGRADES
 
     fps = get_fingerprints()
+    from data.closeout import load_closeout
+    closeout = load_closeout()
+    coverage = max((fp.race_round for fp in fps), default=0)
     roster = _driver_roster_from_data(fps)
     out = [
         "LATENTLAP 2026 SEASON DIGEST",
-        "(Real 2026 Formula 1 session data from FastF1. Figures are measured, "
-        "except where marked as predictions.)",
+        f"Telemetry-derived analysis through R{coverage}; classifications through R{closeout.get('final_round', coverage)}.",
+        "Timing/results are observations. Fingerprint, ERS and pace signals are derived/inferred; forecasts are model outputs.",
         "",
     ]
 
@@ -368,6 +371,15 @@ def build_season_digest():
             out.append(
                 f"  P{row['pos']} {row['name']} ({row['team']}): {row['points']:.0f} pts"
             )
+        out.append("")
+
+    if closeout:
+        out.append("CLOSEOUT CLASSIFICATIONS (Jolpica; not telemetry-derived):")
+        for rnd, race in closeout["rounds"].items():
+            q = race["sessions"]["Q"]["rows"][0]
+            podium = ", ".join(row["code"] for row in race["sessions"]["R"]["rows"][:3])
+            out.append(f"  R{rnd} {race['circuit']}: qualifying P1 {q['code']} ({q['Q3']}); race podium {podium}")
+        out.append("FIA chassis/aero declarations through R23 are recorded; no isolated performance gains or carryover asserted.")
         out.append("")
 
     gaps = defaultdict(list)

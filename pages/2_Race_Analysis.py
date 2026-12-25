@@ -31,6 +31,7 @@ from app.data_loader import (
 from app.ui import inject_global_css, page_header, section_header
 from config import lineup_for_round
 from data.race_knowledge import load_dossier
+from data.closeout import closeout_rounds
 
 
 st.set_page_config(
@@ -366,7 +367,8 @@ page_header(
     "Start with the session story, then inspect a driver or team. The full field stays available without dominating the page.",
 )
 
-circuit_map = get_circuits_with_data()
+observed_rounds = closeout_rounds()
+circuit_map = {**{n: d["circuit"] for n, d in observed_rounds.items()}, **get_circuits_with_data()}
 if not circuit_map:
     st.warning("No session data in store. Run the pipeline locally first.")
     st.stop()
@@ -386,7 +388,7 @@ with select_a:
 selected_round = round_options[round_label]
 
 available = sorted(
-    get_sessions_for_round(selected_round),
+    set(get_sessions_for_round(selected_round)) | set(observed_rounds.get(selected_round, {}).get("sessions", {})),
     key=lambda session: SESSION_ORDER.get(session, 99),
 )
 if not available:
@@ -409,7 +411,17 @@ fps = [
     if fp.race_round == selected_round and fp.session_type == session
 ]
 if not fps:
-    st.info(f"No analytical data for {SESSION_LABELS.get(session, session)}.")
+    observed = observed_rounds.get(selected_round, {}).get("sessions", {}).get(session)
+    if observed:
+        st.caption(f"R{selected_round} · {circuit_map[selected_round]} · {SESSION_LABELS[session]}")
+        st.info("Classification available. Telemetry-derived pace, sector, ERS and stint analysis is pending; no synthetic fingerprints are shown.")
+        dossier = _dossier(selected_round)
+        if dossier.get("weekend_summary"):
+            st.markdown(dossier["weekend_summary"])
+        st.dataframe(pd.DataFrame(observed["rows"]), hide_index=True, use_container_width=True)
+        st.caption(f"Source: Jolpica classification · {observed['source']}")
+    else:
+        st.info(f"No analytical data for {SESSION_LABELS.get(session, session)}.")
     st.stop()
 
 is_race = session in ("R", "S")

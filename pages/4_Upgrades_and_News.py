@@ -16,7 +16,7 @@ if ROOT not in sys.path:
 
 from app.data_loader import (
     TEAM_COLOURS,
-    current_round,
+    latest_classified_round,
     get_upgrade_timeline,
 )
 from app.ui import inject_global_css, page_header, section_header
@@ -242,7 +242,7 @@ if not events:
     st.warning("No upgrade history is available.")
     st.stop()
 
-now_round = current_round()
+now_round = latest_classified_round()
 confirmed = [event for event in events if not event.get("incoming")]
 incoming = [event for event in events if event.get("incoming")]
 meaningful = [event for event in confirmed if _meaningful(event)]

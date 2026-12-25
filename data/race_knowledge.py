@@ -306,6 +306,18 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
     if dossier.get("weekend_summary"):
         out.append(f"WEEKEND STORY: {dossier['weekend_summary']}")
 
+    if meta.get("coverage") == "classification_only":
+        from data.closeout import closeout_rounds
+        observed = closeout_rounds().get(meta["round"], {}).get("sessions", {})
+        out.append("CLASSIFICATION-ONLY COVERAGE: telemetry, inferred pace, sector, stint and ERS metrics are not yet available.")
+        for session in ("Q", "R"):
+            rows = observed.get(session, {}).get("rows", [])
+            if rows:
+                out.append(f"OBSERVED {session} CLASSIFICATION (Jolpica):")
+                for row in rows:
+                    detail = " / ".join(str(row.get(k) or "—") for k in ("Q1", "Q2", "Q3")) if session == "Q" else f"{row['status']}; {row['laps']} laps; grid {row['grid']}; {row['points']:g} points"
+                    out.append(f"  P{row['pos']} {row['code']} — {row['name']} — {row['team']} — {detail}")
+
     # Race results are a different evidence type from representative pace. For
     # race-result/recap questions, put the deterministic official classification
     # ahead of narrative and pace evidence so the LLM cannot mistake a pace
@@ -352,11 +364,14 @@ def dossier_to_text(dossier: dict, question: str = "") -> str:
     # cannot be overshadowed by season-level PU/update summaries later in the prompt.
     if any(word in q for word in ("upgrade", "development", "floor", "wing", "technical", "aduo")):
         upgrade_items = dossier.get("upgrades_and_technical_context") or []
-        out.append(
-            f"AUTHORITATIVE WEEKEND UPGRADE INVENTORY: {len(upgrade_items)} reviewed entries. "
-            "This list defines what arrived at this event; PU/ADUO and chassis/aero entries "
-            "are separate categories."
-        )
+        if dossier.get("upgrade_review_status") == "pending":
+            out.append("FIA UPGRADE INVENTORY NOT YET REVIEWED; do not infer that no upgrades arrived.")
+        else:
+            out.append(
+                f"AUTHORITATIVE WEEKEND UPGRADE INVENTORY: {len(upgrade_items)} reviewed entries. "
+                "This list defines what arrived at this event; PU/ADUO and chassis/aero entries "
+                "are separate categories."
+            )
         for item in upgrade_items:
             if isinstance(item, str):
                 out.append(f"  - {item}")
